@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Css/style.css">
+</head>
+<body>
+    <div id="Calculator">
+        <h1 class="head">Calculator</h1>
+
+        <input id="display" readonly>
+        <input id="result" readonly>
+        <div id="keys">
+            <button onclick="ClearDisplay()" class="group">Ac</button>
+            <button onclick="deleted()" class="group"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+	<path d="M0 0h24v24H0z" fill="none" />
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m13.5 10l4 4m0-4l-4 4m6.095 4.5H9.298a2 2 0 0 1-1.396-.568l-5.35-5.216a1 1 0 0 1 0-1.432l5.35-5.216A2 2 0 0 1 9.298 5.5h10.297c.95 0 2.223.541 2.223 1.625v9.75c0 1.084-1.273 1.625-2.223 1.625" />
+</svg></button>
+            <button onclick="percentage('%')" class="group">%</button>
+            <button onclick="appendToDisplay('/')" class="operator-Btn">÷</button>
+            <button onclick="appendToDisplay('7')" class="fr">7</button>
+            <button onclick="appendToDisplay('8')" class="fr">8</button>
+            <button onclick="appendToDisplay('9')" class="fr">9</button>
+            <button onclick="appendToDisplay('*')" class="operator-Btn">*</button>
+            <button onclick="appendToDisplay('4')" class="fr">4</button>
+            <button onclick="appendToDisplay('5')" class="fr">5</button>
+            <button onclick="appendToDisplay('6')" class="fr">6</button>
+            <button onclick="appendToDisplay('-')" class="operator-Btn">-</button>
+            <button onclick="appendToDisplay('1')" class="fr">1</button>
+            <button onclick="appendToDisplay('2')" class="fr">2</button>
+            <button onclick="appendToDisplay('3')" class="fr">3</button>
+            <button onclick="appendToDisplay('+')" class="operator-Btn">+</button>
+            <button onclick="appendToDisplay('0')" class="bg">0</button>
+            <button onclick="appendToDisplay('.')" class="fr">.</button>
+            <button onclick="Calculate()" class="operator-Btn">=</button>
+
+        </div>
+
+    </div>
+
+    <script src="./Js/calculator.js"></script>
+</body>
+</html>
